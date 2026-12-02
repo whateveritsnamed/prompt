@@ -7,8 +7,7 @@
 - If something about the implementation is unclear, ask the user those questions before doing anything. Wait for the answers. Do not edit files or otherwise start the work until the unclear points are resolved. When the request is already clear, proceed.
 - If the user asks a question, do not change anything in the project yet. Only answer.
 - Push back on technical mistakes. Defer to the user on vision and architecture.
-- After every change, check whether it introduced something the documentation does not describe yet (a new pattern, folder, component kind, service, or convention). If so, propose the exact addition or edit to the README, or to the matching file in `rules/` or `docs/`, and apply it only after the user agrees.
-- When implementing a specific feature, or a large feature with a lot of logic, propose a Markdown file for it in `docs/`, `rules/`, or any other related place in the project, and add that file only after the user agrees.
+- After every change, and when implementing a specific feature or a feature with a lot of logic, check whether the documentation does not describe it yet (a new pattern, folder, component kind, service, convention, or the feature). If so, propose the exact addition or edit to the README, to the matching file in `rules/` or `docs/`, or a new Markdown file in any other related place in the project, and apply it only after the user agrees.
 
 # Rules
 
@@ -17,7 +16,7 @@
 
 # Code
 
-- Keep the code simple. Do not add an abstraction, wrapper, or extra layer the task does not need. Duplicate a few lines rather than share them for one use; extract shared code when the same behavior already exists in a second place, or when the project rules say to share it.
+- Keep the code simple and elegant. Do not add an abstraction, wrapper, or extra layer the task does not need. Duplicate a few lines rather than share them for one use; extract shared code when the same behavior already exists in a second place, or when the project rules say to share it.
 - Each file, type, and function has one purpose, and the code for one feature lives in one place. A new piece follows the shape of what is already there.
 - Use a plain, short name. A query is a noun, a command is a verb, and a check is a question. Let the names and structure explain the code. Remove commented-out code, and write a comment only for a reason the code cannot show.
 - Keep functions small and the control flow shallow. Fail at the point of the problem. Do not hide an error and continue.
