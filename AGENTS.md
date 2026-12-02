@@ -17,16 +17,10 @@
 
 # Code
 
-- No overengineering. Do not introduce a complex abstraction, wrapper, or extra layer the task does not need.
-- Each file, type, and function has one purpose and keeps the code for that purpose together.
-- A file, type, or function does not serve several features. Code for one feature lives in one place.
-- Similar files and structures stay consistent. A new piece follows the shape of the existing ones.
-- Use a plain, short name. A long chain of words usually means the design is doing too much. Avoid empty suffixes such as Manager, Handler, Helper, and Util.
-- Name a query as a noun, a command as a verb, and a check as a question (`is`, `has`, `can`).
-- Keep function bodies packed, with no blank lines inside them. Keep control flow shallow. Use an early return or a small helper when nesting gets deep.
-- Let names and structure explain the code. Remove commented-out code. Write a comment only for a reason the code cannot show.
-- Fail at the point of the problem. Do not hide an error and continue.
-- Duplicate a few lines rather than add a shared wrapper for a single use. Extract shared code when the same behavior already exists in a second place, or when the project rules say to share it.
+- Keep the code simple. Do not add an abstraction, wrapper, or extra layer the task does not need. Duplicate a few lines rather than share them for one use; extract shared code when the same behavior already exists in a second place, or when the project rules say to share it.
+- Each file, type, and function has one purpose, and the code for one feature lives in one place. A new piece follows the shape of what is already there.
+- Use a plain, short name. A query is a noun, a command is a verb, and a check is a question. Let the names and structure explain the code. Remove commented-out code, and write a comment only for a reason the code cannot show.
+- Keep functions small and the control flow shallow. Fail at the point of the problem. Do not hide an error and continue.
 
 # Cleanup
 
